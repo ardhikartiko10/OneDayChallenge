@@ -1,0 +1,8 @@
+[
+    {"email1": "drop@drop.rasyidridho.biz.id", "password1": "Testing21", "expectSuccess": true },
+    { "email2": "testqa@test.com", "password2": "password123", "expectSuccess": false },
+    { "email3": "testqa@test.com", "password3": "Testing21", "expectSuccess": false },
+    { "email4": "drop@drop.rasyidridho.biz.id", "password4": "password12", "expectSuccess": false },
+    { "email5": "", "password5": "", "expectSuccess": false }
+]
+
