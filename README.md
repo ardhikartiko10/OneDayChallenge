@@ -1,6 +1,7 @@
 # OneDayChallenge
 
-Link Gdocs : https://docs.google.com/spreadsheets/d/1k6Ww3tVO9V7S9W-MnmkJWtt_6oWhKz25gZ6vB8MFSLc/edit?gid=0#gid=0
+Link Gdocs Challenge 1 : https://docs.google.com/spreadsheets/d/1k6Ww3tVO9V7S9W-MnmkJWtt_6oWhKz25gZ6vB8MFSLc/edit?gid=0#gid=0
+Video record : https://drive.google.com/file/d/154JtTmXnGHoew7J-AC-9opq_6trZ_pnR/view?usp=sharing
 
 
 I've done for this challenge. About the manual testing, reporting bug, recommendation, automation (challenge 2). In this case manual testing, test case and report issue will be back to requirement before to make sure issue or rejected issue.
