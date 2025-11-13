@@ -17,7 +17,8 @@ loginData.forEach((data, index) => {
 
     await loginPage.login(data[emailKey], data[passwordKey]);
     if (data.expectSuccess) {
-      await expect(page).toHaveURL(/dashboard|home/); // Change to match your actual successful login URL
+      await expect(page).toHaveURL(/dashboard|home/);
     }
   });
+
 });
