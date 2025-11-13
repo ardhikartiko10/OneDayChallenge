@@ -9,6 +9,7 @@ export default defineConfig({
 
     video: 'on',        // opsi bisa: 'off' | 'on' | 'retain-on-failure' | 'on-first-retry' :contentReference[oaicite:1]{index=1}
   },
-  outputDir: 'test-results',      // hasil video/screenshot/trace akan disimpan di sini :contentReference[oaicite:2]{index=2}
+  outputDir: 'test-results',
 
 });
+
